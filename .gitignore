@@ -1,0 +1,7 @@
+.DS_Store
+.vscode/
+target/
+logs/
+*.log
+*.iml
+
